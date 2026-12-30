@@ -386,9 +386,9 @@
     // `discord`, `facebook`, `github`, `gitlab`, `google`, `keycloak`, `linkedin_oidc`, `notion`, `twitch`,
     // `twitter`, `x`, `slack_oidc`, `spotify`, `workos`, `zoom`.
     "external": {
-      // Login do LORE. Para testar localmente, defina as duas variáveis em supabase/.env e troque para true.
+      // Login do LORE. As duas variáveis ficam em supabase/.env; veja docs/configuracao.md.
       "google": {
-        "enabled": false,
+        "enabled": true,
         "client_id": "env(SUPABASE_AUTH_EXTERNAL_GOOGLE_CLIENT_ID)",
         "secret": "env(SUPABASE_AUTH_EXTERNAL_GOOGLE_CLIENT_SECRET)",
         "redirect_uri": "http://127.0.0.1:54321/auth/v1/callback"

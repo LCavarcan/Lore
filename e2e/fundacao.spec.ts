@@ -2,7 +2,8 @@ import { criarPerfil, entrarComContaNova, entrarComoAdmin, expect, nomeUnico, sq
 
 const PNG = Buffer.from('iVBORw0KGgoAAAANSUhEUgAAAAEAAAABCAYAAAAfFcSJAAAADUlEQVR42mNk+M9QDwADhgGAWjR9awAAAABJRU5ErkJggg==', 'base64')
 
-test('login avisa que o Google não está configurado no ambiente local', async ({ page }) => {
+test('login avisa quando o Google não está configurado', async ({ page }) => {
+  await page.route('**/auth/v1/settings', (route) => route.fulfill({ json: { external: { google: false } } }))
   await page.goto('/')
   await expect(page).toHaveURL('/entrar')
   await expect(page.getByText(/ainda não foi configurado/)).toBeVisible()

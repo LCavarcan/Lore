@@ -14,9 +14,9 @@
 - [x] Telas: login, resgate de convite, perfil, ajustes, administração de convites
 - [x] Testes: unidade e interface (Vitest), RLS (pgTAP), jornadas em desktop e celular (Playwright), sob a CSP de produção
 - [x] Workflow de CI escrito
-- [ ] CI executado no GitHub (depende do primeiro push)
-- [ ] Login Google real testado (depende do Google Cloud)
-- [ ] Deploy no Supabase e no Cloudflare Pages
+- [x] CI executado no GitHub
+- [x] Login Google real testado no site publicado (30/12/2026)
+- [x] Deploy no Supabase e no Cloudflare Pages: <https://lore-192.pages.dev>
 - [ ] Backup semanal criptografado, com restauração testada
 - [ ] Limpeza periódica de contas sem convite (decisão 0004)
 

@@ -2,7 +2,7 @@
 
 Rede social privada, por convite, para registrar, avaliar e compartilhar livros, filmes e séries.
 
-**Estado atual:** Fase 1 (Fundação) em andamento. Convites, perfis e políticas de acesso funcionam no ambiente local. Faltam o login Google real, o deploy e o backup.
+**Estado atual:** Fase 1 (Fundação) em andamento. Convites, perfis, políticas de acesso e login Google estão no ar em <https://lore-192.pages.dev>. Falta o backup.
 
 ## Começar
 
